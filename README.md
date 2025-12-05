@@ -17,8 +17,11 @@ Cleans and prepares the time series
 Performs trend–seasonality–residual decomposition
 
 Implements:
+
 ✔ Moving Average Model
+
 ✔ Holt-Winters Exponential Smoothing
+
 ✔ SARIMA (Seasonal ARIMA)
 
 Evaluates each model using RMSE
@@ -61,12 +64,6 @@ yfinance	Fetch stock price data
 matplotlib	Plotting & visualization
 statsmodels	Time-series modeling (HW, SARIMA)
 sklearn	RMSE calculation
-
-📂 Project Structure
-📁 Stock-Forecasting-Project/
-│
-├── stock_price_forecasting.ipynb   
-├── README.md           # Project documentation
 
 ▶️ How to Run the Project
 1. Install Dependencies
